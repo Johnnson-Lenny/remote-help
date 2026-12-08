@@ -1,0 +1,54 @@
+# remote-help 一键自建部署：信令服务器 + TURN 中继 + 自动 HTTPS。
+# 用法见 ../docs/DEPLOY.md —— cp .env.example .env 并填好变量后：
+#   docker compose up -d
+
+services:
+  signaling:
+    build: .
+    restart: unless-stopped
+    environment:
+      RH_LISTEN: ":8080"
+      RH_ROOM_TTL: "10m"
+      RH_MAX_ROOMS: "500"
+      # 客户端 IP 来自 Caddy 的 X-Forwarded-For
+      RH_TRUST_PROXY: "1"
+      # 默认关闭日志，排障时临时改为 "1"
+      RH_LOG: "0"
+    expose:
+      - "8080"
+
+  coturn:
+    image: coturn/coturn:latest
+    restart: unless-stopped
+    network_mode: host          # TURN 需要直接使用主机网络转发媒体
+    command: >
+      -n --log-redundant
+      --listening-port=3478
+      --tls-listening-port=5349
+      --fingerprint
+      --lt-cred-mech
+      --user=${RH_TURN_USER}:${RH_TURN_PASS}
+      --realm=remote-help
+      --external-ip=${RH_PUBLIC_IP}
+      --no-cli
+      --no-multicast-peers
+      --no-tcp-relay
+      --min-port=49160
+      --max-port=49260
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      RH_DOMAIN: ${RH_DOMAIN}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+
+volumes:
+  caddy-data:
+  caddy-config:

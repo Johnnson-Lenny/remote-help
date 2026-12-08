@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/rh_video_bg">
+
+    <!-- 父母手机屏幕 -->
+    <org.webrtc.SurfaceViewRenderer
+        android:id="@+id/remote_screen"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- 父母摄像头 PiP -->
+    <org.webrtc.SurfaceViewRenderer
+        android:id="@+id/elder_cam"
+        android:layout_width="108dp"
+        android:layout_height="152dp"
+        android:layout_gravity="top|end"
+        android:layout_margin="12dp"
+        android:visibility="gone" />
+
+    <!-- 连接状态浮层 -->
+    <LinearLayout
+        android:id="@+id/status_overlay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:background="@drawable/bg_status_overlay"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ProgressBar
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal" />
+
+        <TextView
+            android:id="@+id/status_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="12dp"
+            android:text="@string/helper_connecting"
+            android:textColor="@color/white"
+            android:textSize="18sp" />
+    </LinearLayout>
+
+    <!-- 控制条 -->
+    <LinearLayout
+        android:id="@+id/controls_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="@drawable/bg_controls"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <ImageButton
+            android:id="@+id/btn_key_back"
+            style="@style/RhControlButton"
+            android:contentDescription="@string/key_back"
+            android:src="@drawable/ic_back" />
+
+        <ImageButton
+            android:id="@+id/btn_key_home"
+            style="@style/RhControlButton"
+            android:contentDescription="@string/key_home"
+            android:src="@drawable/ic_home" />
+
+        <ImageButton
+            android:id="@+id/btn_key_recents"
+            style="@style/RhControlButton"
+            android:contentDescription="@string/key_recents"
+            android:src="@drawable/ic_recents" />
+
+        <ImageButton
+            android:id="@+id/btn_mic"
+            style="@style/RhControlButton"
+            android:contentDescription="@string/toggle_mic"
+            android:src="@drawable/ic_mic" />
+
+        <ImageButton
+            android:id="@+id/btn_cam"
+            style="@style/RhControlButton"
+            android:contentDescription="@string/toggle_cam"
+            android:src="@drawable/ic_video" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <ImageButton
+            android:id="@+id/btn_exit"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:backgroundTint="@color/rh_danger"
+            android:contentDescription="@string/end_session"
+            android:src="@drawable/ic_end" />
+    </LinearLayout>
+</FrameLayout>

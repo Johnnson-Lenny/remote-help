@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">remote-help</string>
+    <string name="app_tagline">Family remote assistance for elderly — see their screen, guide them hands-on</string>
+
+    <!-- 首页 -->
+    <string name="anti_fraud_notice">Fraud warning: NO real customer service, bank staff, or public security officer will ever ask you to install a remote-assist app and read out a security code. If anyone does, it is a scam — hang up immediately.</string>
+    <string name="role_elder_title">I need help</string>
+    <string name="role_elder_desc">For parents: one tap to get guided by your family</string>
+    <string name="role_helper_title">I will help</string>
+    <string name="role_helper_desc">For family: connect to your parent\'s phone</string>
+    <string name="home_footer">Works only with a connection code + family security code. Sessions are single-use and always visible to the assisted person.</string>
+
+    <!-- 通知渠道 -->
+    <string name="channel_session">Assistance session</string>
+    <string name="channel_session_desc">Shows when a remote assistance session is in progress</string>
+
+    <!-- 老人端主页 -->
+    <string name="elder_home_title">Remote Help</string>
+    <string name="elder_help_button">Ask for help</string>
+    <string name="elder_help_button_hint">Your family will see your screen and help you</string>
+    <string name="elder_scan_pairing">Scan family pairing code</string>
+    <string name="elder_paired_with">Paired with %1$s</string>
+    <string name="elder_need_pairing">Not set up yet. Please ask your family to show you their pairing code, then tap “Scan family pairing code”.</string>
+    <string name="settings">Settings</string>
+
+    <!-- 无障碍 / 悬浮窗权限引导 -->
+    <string name="dialog_overlay_title">Allow on-top banner</string>
+    <string name="dialog_overlay_message">During a session we keep a small banner on screen so you can always see and end the assistance at any time. Please allow “Display over other apps” in the next screen.</string>
+    <string name="dialog_accessibility_title">Turn on touch assistance</string>
+    <string name="dialog_accessibility_message">This lets your family tap and swipe for you on this phone. It is used only during the session and collects nothing. Turn on “remote-help” in Accessibility settings.</string>
+    <string name="go_enable">Enable</string>
+    <string name="view_only">Screen share only</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="back">Back</string>
+    <string name="save">Save</string>
+
+    <!-- 等待连接页 -->
+    <string name="code_waiting_title">Call your family</string>
+    <string name="code_waiting_desc">Read these numbers to them over the phone:</string>
+    <string name="code_instruction">1. Call your child and say: “I need help with my phone.”\n2. Read out the numbers below.\n3. Wait — your phone will connect automatically.</string>
+    <string name="code_never_tell">The family security code is only for your family. Never tell it to anyone who calls you — even if they claim to be customer service.</string>
+    <string name="code_countdown">Valid for %1$02d:%2$02d</string>
+    <string name="code_repeat_tts">Read the code aloud</string>
+    <string name="code_cancel">Cancel request</string>
+    <string name="code_expired">The code expired. Please tap “Ask for help” again.</string>
+    <string name="code_tts">Please call your family and tell them the connection code: %1$s</string>
+    <string name="toast_cancelled">Cancelled</string>
+    <string name="scan_prompt">Point the camera at your family\'s pairing code</string>
+
+    <!-- 配对 -->
+    <string name="pair_qr_title">Family pairing code</string>
+    <string name="pair_qr_hint">Ask your parent to scan this with remote-help → “Scan family pairing code”. Scan in person or during a video call, never send it via messages.</string>
+    <string name="pair_invalid">Not a valid remote-help pairing code</string>
+    <string name="pair_done">Paired with %1$s</string>
+    <string name="default_helper_name">Family</string>
+    <string name="elder_default_name">Parent</string>
+
+    <!-- 老人端会话页 -->
+    <string name="elder_session_title">%1$s is helping you</string>
+    <string name="elder_video_hint">You will see your family here during the call</string>
+    <string name="elder_end_session">End help</string>
+
+    <!-- 子女端 -->
+    <string name="helper_home_title">Help your parent</string>
+    <string name="helper_home_desc">Enter the 6-digit code shown on their phone</string>
+    <string name="helper_code_hint">Connection code (6 digits)</string>
+    <string name="helper_security_hint">Family security code</string>
+    <string name="helper_connect">Connect and help</string>
+    <string name="helper_pairing_qr">Show family pairing code</string>
+    <string name="helper_need_server">Set your self-hosted server address in Settings first</string>
+    <string name="helper_connect_only_family">A session can only be established with the code read over the phone plus the shared family security code. If you don\'t know either one, you cannot connect.</string>
+    <string name="helper_connecting">Connecting…</string>
+    <string name="helper_connected">Helping %1$s — tap their screen to operate it</string>
+    <string name="toggle_mic">Microphone</string>
+    <string name="toggle_cam">Camera</string>
+    <string name="end_session">End session</string>
+    <string name="key_back">Back</string>
+    <string name="key_home">Home</string>
+    <string name="key_recents">Recent apps</string>
+
+    <!-- 设置 -->
+    <string name="settings_server_url">Self-hosted signaling server (https://…)</string>
+    <string name="settings_security_code">Family security code (4–8 digits)</string>
+    <string name="settings_my_name">My display name</string>
+    <string name="settings_elder_video">Elder phone: also share my camera (video call)</string>
+    <string name="settings_turn_section">TURN relay (optional, for strict networks)</string>
+    <string name="settings_turn_url">TURN server (turn://…)</string>
+    <string name="settings_turn_user">TURN username</string>
+    <string name="settings_turn_pass">TURN password</string>
+    <string name="settings_saved">Saved</string>
+    <string name="settings_need_https">The server address must start with https:// (for your privacy)</string>
+
+    <!-- 通知文案 -->
+    <string name="notif_waiting_title">Waiting for your family to connect</string>
+    <string name="notif_waiting_text">Tell them the connection code over the phone</string>
+    <string name="notif_connecting_title">Family is connecting…</string>
+    <string name="notif_connecting_text">Almost there</string>
+    <string name="notif_active_title">Remote assistance in progress</string>
+    <string name="notif_active_text">%1$s is helping you. Tap to end at any time.</string>
+
+    <!-- 状态/错误 -->
+    <string name="elder_bad_auth">Someone tried to connect with a wrong security code and was rejected.</string>
+    <string name="elder_bad_auth_tts">Someone tried to connect with a wrong security code and was rejected. If this was your family, please check the security code.</string>
+    <string name="elder_connected_tts">%1$s has connected and is now helping you.</string>
+    <string name="elder_ended_tts">Assistance has ended.</string>
+    <string name="elder_overlay_banner">Assistance in progress</string>
+    <string name="elder_overlay_stop">End</string>
+    <string name="ended_expired">The connection code expired. Please start again.</string>
+    <string name="ended_self">Session ended.</string>
+    <string name="ended_helper">Your family ended the session.</string>
+    <string name="ended_elder">Your parent ended the session.</string>
+    <string name="ended_remote">The other side ended the session.</string>
+    <string name="ended_projection">Screen sharing was stopped on this phone.</string>
+    <string name="ended_generic">Session ended.</string>
+    <string name="err_projection">Could not start screen sharing. Please try again.</string>
+    <string name="err_rtc">Could not establish the call channel.</string>
+    <string name="err_network">Network problem. Please check the connection and try again.</string>
+    <string name="err_p2p_failed">Could not reach the other phone. Both devices may need the self-hosted TURN relay (see Settings).</string>
+    <string name="err_auth_failed">Signal verification failed. Connection aborted.</string>
+    <string name="err_wrong_security_code">Security code is not correct. Please confirm with your family and retry.</string>
+    <string name="err_code_invalid">Connection code invalid or expired. Ask your parent to generate a new one.</string>
+    <string name="err_already_joined">Someone already connected with this code. Ask your parent to generate a new one.</string>
+    <string name="err_rate_limited">Too many attempts. Please wait a moment and try again.</string>
+    <string name="err_server_busy">Server busy. Please try again later.</string>
+    <string name="err_code_format">Enter the 6-digit code shown on your parent\'s phone</string>
+    <string name="err_security_code_format">Security code must be 4–8 digits</string>
+    <string name="err_generic">Something went wrong. Please try again.</string>
+
+    <!-- 无障碍服务 -->
+    <string name="accessibility_service_label">remote-help touch assistance</string>
+    <string name="accessibility_service_description">Only during an assistance session you started: turns the touch events sent by your family into taps and swipes on this phone. It does not read your screen aloud and collects nothing.</string>
+</resources>

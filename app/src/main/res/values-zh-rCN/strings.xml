@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">远程帮帮</string>
+    <string name="app_tagline">让子女看得见、帮得上的父母手机远程协助</string>
+
+    <!-- 首页 -->
+    <string name="anti_fraud_notice">防诈骗提醒：任何真正的客服、银行、公安，都绝不会要求您安装远程协助软件、也绝不会索要安全码。遇到这种情况，请立刻挂断电话，那是骗子。</string>
+    <string name="role_elder_title">我需要帮助</string>
+    <string name="role_elder_desc">父母使用：按一下，家人就能帮您</string>
+    <string name="role_helper_title">我来帮忙</string>
+    <string name="role_helper_desc">子女使用：连接并协助父母的手机</string>
+    <string name="home_footer">连接必须同时持有电话告知的连接码和家人的安全码。每次协助都是一次性的，且全程对被帮助的人可见。</string>
+
+    <!-- 通知渠道 -->
+    <string name="channel_session">协助会话</string>
+    <string name="channel_session_desc">远程协助进行中时显示</string>
+
+    <!-- 老人端主页 -->
+    <string name="elder_home_title">远程帮帮</string>
+    <string name="elder_help_button">发起求助</string>
+    <string name="elder_help_button_hint">家人会看到您的屏幕，手把手教您</string>
+    <string name="elder_scan_pairing">扫描家人的配对码</string>
+    <string name="elder_paired_with">已与「%1$s」配对</string>
+    <string name="elder_need_pairing">还没有设置好。请让家人出示配对码，然后点「扫描家人的配对码」。</string>
+    <string name="settings">设置</string>
+
+    <!-- 无障碍 / 悬浮窗权限引导 -->
+    <string name="dialog_overlay_title">允许显示提醒横幅</string>
+    <string name="dialog_overlay_message">协助进行时，屏幕上会一直有一条小横幅，方便您随时看到、随时一键结束。请在接下来的页面里允许「显示在其他应用上层」。</string>
+    <string name="dialog_accessibility_title">开启触控协助</string>
+    <string name="dialog_accessibility_message">开启后，家人才能在这台手机上替您点按和滑动。只在协助过程中使用，不读取、不上报任何内容。请在「无障碍设置」里找到并开启「远程帮帮」。</string>
+    <string name="go_enable">去开启</string>
+    <string name="view_only">本次仅观看</string>
+    <string name="cancel">取消</string>
+    <string name="ok">好的</string>
+    <string name="back">返回</string>
+    <string name="save">保存</string>
+
+    <!-- 等待连接页 -->
+    <string name="code_waiting_title">给家人打个电话</string>
+    <string name="code_waiting_desc">把下面这串数字念给TA听：</string>
+    <string name="code_instruction">1. 给子女打电话，说：“我手机需要帮忙。”\n2. 念出下面这串数字。\n3. 等一下就好，手机会自动连上。</string>
+    <string name="code_never_tell">安全码只属于家人，永远不要在电话里告诉任何人——哪怕对方自称客服或警察。</string>
+    <string name="code_countdown">有效时间 %1$02d:%2$02d</string>
+    <string name="code_repeat_tts">再念一遍</string>
+    <string name="code_cancel">取消求助</string>
+    <string name="code_expired">连接码已过期。请重新点「发起求助」。</string>
+    <string name="code_tts">请给家人打电话，告诉他们连接码是：%1$s</string>
+    <string name="toast_cancelled">已取消</string>
+    <string name="scan_prompt">把相机对准家人手机上的配对码</string>
+
+    <!-- 配对 -->
+    <string name="pair_qr_title">家庭配对码</string>
+    <string name="pair_qr_hint">请父母用「远程帮帮」的「扫描家人的配对码」扫这张码。建议当面或视频时扫，不要通过聊天软件发送。</string>
+    <string name="pair_invalid">这不是有效的远程帮帮配对码</string>
+    <string name="pair_done">已与「%1$s」配对</string>
+    <string name="default_helper_name">家人</string>
+    <string name="elder_default_name">爸妈</string>
+
+    <!-- 老人端会话页 -->
+    <string name="elder_session_title">「%1$s」正在协助您</string>
+    <string name="elder_video_hint">通话时会在这里看到家人</string>
+    <string name="elder_end_session">结束帮助</string>
+
+    <!-- 子女端 -->
+    <string name="helper_home_title">帮助父母</string>
+    <string name="helper_home_desc">输入父母手机上显示的 6 位数字</string>
+    <string name="helper_code_hint">连接码（6 位数字）</string>
+    <string name="helper_security_hint">家庭安全码</string>
+    <string name="helper_connect">连接并开始帮助</string>
+    <string name="helper_pairing_qr">出示家庭配对码</string>
+    <string name="helper_need_server">请先在设置里填写自建服务器地址</string>
+    <string name="helper_connect_only_family">只有同时拿到电话里念出的连接码和家人共享的安全码，才能建立连接。缺一个都连不上。</string>
+    <string name="helper_connecting">正在连接…</string>
+    <string name="helper_connected">正在帮助 %1$s：点屏幕上的位置即可替TA操作</string>
+    <string name="toggle_mic">麦克风</string>
+    <string name="toggle_cam">摄像头</string>
+    <string name="end_session">结束会话</string>
+    <string name="key_back">返回</string>
+    <string name="key_home">主页</string>
+    <string name="key_recents">最近任务</string>
+
+    <!-- 设置 -->
+    <string name="settings_server_url">自建信令服务器地址（https://…）</string>
+    <string name="settings_security_code">家庭安全码（4–8 位数字）</string>
+    <string name="settings_my_name">我的称呼（显示给对方）</string>
+    <string name="settings_elder_video">老人端：协助时同时打开我的摄像头（视频通话）</string>
+    <string name="settings_turn_section">TURN 中继（可选，网络受限时使用）</string>
+    <string name="settings_turn_url">TURN 服务器（turn://…）</string>
+    <string name="settings_turn_user">TURN 用户名</string>
+    <string name="settings_turn_pass">TURN 密码</string>
+    <string name="settings_saved">已保存</string>
+    <string name="settings_need_https">服务器地址必须以 https:// 开头（保护您的隐私）</string>
+
+    <!-- 通知文案 -->
+    <string name="notif_waiting_title">正在等待家人连接</string>
+    <string name="notif_waiting_text">请通过电话把连接码告诉家人</string>
+    <string name="notif_connecting_title">家人正在连接…</string>
+    <string name="notif_connecting_text">马上就好</string>
+    <string name="notif_active_title">远程协助进行中</string>
+    <string name="notif_active_text">「%1$s」正在协助您，随时可以一键结束</string>
+
+    <!-- 状态/错误 -->
+    <string name="elder_bad_auth">有人用错误的安全码尝试连接，已被拒绝。</string>
+    <string name="elder_bad_auth_tts">有人用错误的安全码尝试连接，已被拒绝。如果是您的家人，请核对一下安全码。</string>
+    <string name="elder_connected_tts">%1$s已经连上，正在协助您。</string>
+    <string name="elder_ended_tts">协助已结束。</string>
+    <string name="elder_overlay_banner">远程协助中</string>
+    <string name="elder_overlay_stop">结束</string>
+    <string name="ended_expired">连接码已过期，请重新发起求助。</string>
+    <string name="ended_self">会话已结束。</string>
+    <string name="ended_helper">家人已结束协助。</string>
+    <string name="ended_elder">父母已结束协助。</string>
+    <string name="ended_remote">对方已结束会话。</string>
+    <string name="ended_projection">本机的屏幕共享已被停止。</string>
+    <string name="ended_generic">会话已结束。</string>
+    <string name="err_projection">屏幕共享启动失败，请重试。</string>
+    <string name="err_rtc">通话通道建立失败。</string>
+    <string name="err_network">网络出了问题，请检查后重试。</string>
+    <string name="err_p2p_failed">无法连通对方手机。两台设备可能都需要在设置里配置自建的 TURN 中继。</string>
+    <string name="err_auth_failed">信令校验失败，已中止连接。</string>
+    <string name="err_wrong_security_code">安全码不正确。请和家人核对后再试。</string>
+    <string name="err_code_invalid">连接码无效或已过期，请让父母重新生成。</string>
+    <string name="err_already_joined">这个码已有人连接，请让父母重新生成。</string>
+    <string name="err_rate_limited">尝试过于频繁，请稍候再试。</string>
+    <string name="err_server_busy">服务器繁忙，请稍后再试。</string>
+    <string name="err_code_format">请输入父母手机上显示的 6 位数字</string>
+    <string name="err_security_code_format">安全码应为 4–8 位数字</string>
+    <string name="err_generic">出了点问题，请重试。</string>
+
+    <!-- 无障碍服务 -->
+    <string name="accessibility_service_label">远程帮帮触控协助</string>
+    <string name="accessibility_service_description">仅在您主动发起的协助过程中：把家人发来的触控还原成本机的点按与滑动。不会朗读屏幕、不收集任何内容。</string>
+</resources>

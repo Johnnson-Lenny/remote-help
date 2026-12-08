@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      适老化：固定浅色主题（不随系统深色切换），大字号、高对比。
+      老人端所有文案在布局中使用 16sp 以上的字号。
+    -->
+    <style name="Theme.RemoteHelp" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/rh_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/rh_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/rh_on_primary_container</item>
+        <item name="colorSecondary">@color/rh_secondary</item>
+        <item name="colorError">@color/rh_danger</item>
+        <item name="android:colorBackground">@color/rh_background</item>
+        <item name="android:statusBarColor">@color/rh_primary</item>
+        <item name="android:navigationBarColor">@color/rh_background</item>
+    </style>
+
+    <!-- 子女端会话控制按钮 -->
+    <style name="RhControlButton">
+        <item name="android:layout_width">56dp</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:layout_margin">6dp</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="android:padding">12dp</item>
+    </style>
+</resources>

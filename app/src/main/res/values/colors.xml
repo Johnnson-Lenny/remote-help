@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主色：温和深绿（老人友好，避开刺眼的红/蓝） -->
+    <color name="rh_primary">#1B6E4A</color>
+    <color name="rh_primary_dark">#0F4D33</color>
+    <color name="rh_primary_container">#C9F0DB</color>
+    <color name="rh_on_primary_container">#07321F</color>
+
+    <!-- 强调/提示 -->
+    <color name="rh_secondary">#B4741B</color>
+    <color name="rh_danger">#D32F2F</color>
+    <color name="rh_warn_bg">#FFF3D6</color>
+
+    <!-- 背景 -->
+    <color name="rh_background">#FAF7F2</color>
+
+    <!-- 通用 -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="rh_video_bg">#FF101010</color>
+</resources>

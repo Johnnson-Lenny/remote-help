@@ -1,0 +1,5 @@
+# Caddy 反向代理：为信令服务器自动配置 HTTPS。
+# 域名通过环境变量 RH_DOMAIN 注入（见 docker-compose.yml / .env）。
+{$RH_DOMAIN} {
+	reverse_proxy signaling:8080
+}

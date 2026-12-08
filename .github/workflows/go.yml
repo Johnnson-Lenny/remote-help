@@ -1,0 +1,32 @@
+name: signaling-server
+
+on:
+  push:
+    paths: ["signaling-server/**", ".github/workflows/go.yml"]
+  pull_request:
+    paths: ["signaling-server/**", ".github/workflows/go.yml"]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: signaling-server
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.23"
+
+      - name: Check formatting
+        run: test -z "$(gofmt -l .)" || (gofmt -l . && exit 1)
+
+      - name: Vet
+        run: go vet ./...
+
+      - name: Test (with race detector)
+        run: go test -race -count=1 ./...
+
+      - name: Build
+        run: go build -trimpath -o /dev/null .

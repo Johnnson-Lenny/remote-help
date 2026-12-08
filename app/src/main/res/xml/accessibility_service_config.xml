@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  无障碍服务配置：仅声明手势注入（canPerformGestures）与可检索窗口内容
+  （文本注入用）。不订阅任何无障碍事件（不声明 accessibilityEventTypes，
+  即默认不接收事件流），不读取屏幕内容上报，不响应任何按键。
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagDefault"
+    android:canPerformGestures="true"
+    android:canRetrieveWindowContent="true"
+    android:description="@string/accessibility_service_description"
+    android:notificationTimeout="100" />

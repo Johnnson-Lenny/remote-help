@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 白色心形居中（自适应图标前景，安全区内） -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,74C42,64 30,55 30,43C30,35.5 36,29 43.5,29C47.5,29 51.5,31 54,34C56.5,31 60.5,29 64.5,29C72,29 78,35.5 78,43C78,55 66,64 54,74Z" />
+</vector>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+      remote-help 权限说明（按需最小化）：
+      - INTERNET            连接自建信令服务器与 WebRTC
+      - RECORD_AUDIO        语音通话（双方）
+      - CAMERA              视频通话（双方，可拒绝，拒绝后仅语音）
+      - POST_NOTIFICATIONS  前台服务通知（Android 13+）
+      - FOREGROUND_SERVICE* 老人端会话前台服务（屏幕共享/麦克风/摄像头）
+      - SYSTEM_ALERT_WINDOW 会话期间常驻"远程协助中"横幅与一键结束按钮（反滥用核心）
+      - WAKE_LOCK           会话期间保持屏幕可用
+      无定位、无通讯录、无存储、无任何遥测。
+    -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CAMERA" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
+    <application
+        android:name=".App"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:enableOnBackInvokedCallback="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locales_config"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.RemoteHelp"
+        tools:targetApi="34">
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.ElderMainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.ElderCodeActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.ElderSessionActivity"
+            android:excludeFromRecents="false"
+            android:exported="false"
+            android:launchMode="singleTop" />
+
+        <activity
+            android:name=".ui.HelperMainActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.HelperSessionActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".ui.SettingsActivity"
+            android:exported="false" />
+
+        <!--
+          老人端会话前台服务：屏幕采集（mediaProjection）+ 语音（microphone）+
+          可选摄像头（camera）。只有老人主动点"发起求助"并完成系统授权后才会运行，
+          会话结束即完全停止——不存在无人值守的后台远程能力。
+        -->
+        <service
+            android:name=".session.ElderSessionService"
+            android:exported="false"
+            android:foregroundServiceType="mediaProjection|microphone|camera" />
+
+        <!--
+          无障碍服务：仅用于把子女端发来的触控/文本还原为父母手机上的点击与输入。
+          它不朗读屏幕、不上报任何内容；见 res/xml/accessibility_service_config.xml。
+        -->
+        <service
+            android:name=".session.ElderAccessibilityService"
+            android:exported="false"
+            android:label="@string/accessibility_service_label"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/accessibility_service_config" />
+        </service>
+    </application>
+</manifest>

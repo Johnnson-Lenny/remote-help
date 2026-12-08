@@ -1,0 +1,33 @@
+# ---- Android / Gradle ----
+.gradle/
+build/
+app/build/
+app/release/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ---- 签名密钥（严禁提交！）----
+*.jks
+*.keystore
+key.properties
+!debug.keystore.template
+
+# ---- Go ----
+*.exe
+*.test
+*.out
+signaling-server/signaling-server
+signaling-server/bin/
+
+# ---- 运行时 / 环境 ----
+*.log
+.env
+.DS_Store
+Thumbs.db
+
+# ---- 本地工具会话状态（严禁提交）----
+.mimosa/
