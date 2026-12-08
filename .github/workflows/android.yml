@@ -31,7 +31,9 @@ jobs:
           distribution: temurin
           java-version: "21"
 
-      - uses: android-actions/setup-android@v3
+      # ubuntu runner 自带完整 Android SDK（含平台/构建工具许可），
+      # 无需第三方 setup action（android-actions/setup-android 与新版
+      # sdkmanager 不兼容：会尝试安装已废弃的 'tools' 包而失败）。
 
       - uses: gradle/actions/setup-gradle@v4
 
